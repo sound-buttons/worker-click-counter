@@ -6,7 +6,7 @@
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",
-    "format": "prettier --check *.{json,js} src/**/*.{js,ts}"
+    "format": "prettier --check *.json \"src/**/*.ts\""
   },
   "contributors": [
     "Aveek Saha <aveek.s98@gmail.com>",
